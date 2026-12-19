@@ -28,7 +28,7 @@
     "biozone_web": {
       "repo": "https://github.com/AbdoDev1/biozone_web.git",
       "ref": "version-16",
-      "sha": "892a64ab1af83330ee6bcb4ead29da093d9bbe22",
+      "sha": "4298396ae5f926f0f8b2e8f50402fc68364fb4ef",
       "pinned": true
     },
     "mg_ext": {
